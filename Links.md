@@ -1,0 +1,21 @@
+## Textures
+
+http://www.my3dtextures.com
+http://texturelib.com
+
+## Models and sounds
+
+[http://ioquake3.org/extras/models/](http://ioquake3.org/extras/models/)
+[http://md2.sitters-electronics.nl/maps.html](http://md2.sitters-electronics.nl/maps.html)
+[http://openarena.ws/svn/](http://openarena.ws/svn/)
+[https://bitbucket.org/JPLeBreton/purity/src/716dfd8f55a33d7610fcb75d7476c6cecb19fe49/content/base/?at=default](https://bitbucket.org/JPLeBreton/purity/src/716dfd8f55a33d7610fcb75d7476c6cecb19fe49/content/base/?at=default)
+
+## Models
+
+http://www.sweethome3d.com/freeModels.jsp
+https://www.yobi3d.com/#!/search?q=cat&ext=obj&vmax=500&license=1
+https://sketchfab.com/models?features=downloadable&polygons=1k&q=minecraft&sort_by=-likeCount
+
+## Tools
+
+http://bdcraft.net/cubik
