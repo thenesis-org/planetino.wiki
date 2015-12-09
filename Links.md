@@ -1,4 +1,4 @@
-### All kind
+### Photos/Fonts/Videos/Icons
 
 * https://github.com/neutraltone/awesome-stock-resources
 
