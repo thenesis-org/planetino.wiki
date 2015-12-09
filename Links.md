@@ -1,3 +1,7 @@
+### All kind
+
+* https://github.com/neutraltone/awesome-stock-resources
+
 ### Models/textures/sounds
 
 * http://opengameart.org/
