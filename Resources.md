@@ -28,3 +28,5 @@
 ## Tools
 
 * http://bdcraft.net/cubik
+* http://www.wings3d.com
+* https://voxel.codeplex.com
