@@ -37,4 +37,6 @@
 * http://bdcraft.net/cubik
 * http://www.wings3d.com
 * https://voxel.codeplex.com
+* 3D formats import/export and mesh reduction: http://meshlab.sourceforge.net
+* Obj editor: http://www.misfitcode.com/misfitmodel3d/
 * http://trove.wikia.com/wiki/Common_Voxel_Editors
