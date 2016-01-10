@@ -1,3 +1,10 @@
+# File format
+
+* vox: http://ephtracy.github.io/index.html?page=mv_vox_format
+* qb: http://minddesk.com/wiki/index.php?title=Qubicle_Constructor_1:Data_Exchange_With_Qubicle_Binary
+
+# Resources
+
 ### Photos/Fonts/Videos/Icons
 
 * https://github.com/neutraltone/awesome-stock-resources
@@ -30,3 +37,4 @@
 * http://bdcraft.net/cubik
 * http://www.wings3d.com
 * https://voxel.codeplex.com
+* http://trove.wikia.com/wiki/Common_Voxel_Editors
