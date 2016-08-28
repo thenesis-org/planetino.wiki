@@ -22,6 +22,10 @@
 * http://www.my3dtextures.com
 * http://texturelib.com
 
+### Skyboxes
+
+* http://www.custommapmakers.org/skyboxes.php
+
 ### Models and sounds
 
 * [http://ioquake3.org/extras/models/](http://ioquake3.org/extras/models/)
